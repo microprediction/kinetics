@@ -78,7 +78,7 @@ Thurstone (exp06) is the principal computational baseline, not the flagship.
   Relation to thurstone: multiray with the ray coordinate integrated out. [Q6]
 - 5.7 Winner-only identifiability; value of the winning margin. [Q3, open]
 - 5.8 Watermark races: context-conditioned race likelihood vs green-count detection
-  (watermark_races/, queued — an "extremal observation" inference problem with fully
+  (moved to winning `research/watermark_races/`, queued — an "extremal observation" inference problem with fully
   known ground truth; doubles as a stress test of the truncated-field fast transform
   at vocabulary scale). [Q2/Q3 adjacent]
 
